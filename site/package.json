@@ -15,7 +15,7 @@
     "check:drift": "python3 ../scripts/sync_archives.py --check"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#e15c942976322e91ae957a8e61c35e26f874ebec",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#e491f708516563da937d93499a597804c6a5f85d",
     "astro": "^5.18.2"
   }
 }
